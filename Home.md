@@ -1,1 +1,2 @@
-Welcome to the crews-server-spring wiki!
+Welcome to the crews server wiki!
+
